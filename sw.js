@@ -1,6 +1,6 @@
 /* DA01 Tra cứu thể thức thi đấu — Service Worker (kế thừa cơ chế Network-First offline từ mẫu)
    Ưu tiên tải bản mới nhất khi có mạng; mất mạng hoặc mạng chậm (> 6s) lập tức dùng bản lưu trên máy. */
-const VER = 'da01-tracuu-v1.1-20261219';
+const VER = 'da01-tracuu-v1.2-20261219';
 const FILES = [
   './',
   './index.html',

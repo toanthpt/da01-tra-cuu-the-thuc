@@ -1,0 +1,5 @@
+﻿Giả thuyết,Các phép so sánh theo đúng chiều dự đoán,Số phép so,Số ✓,Số ?,Số ✗,Kết luận
+GT1,"F_VT > F_BLT và F_BLT > F_LTT ở 9 tổ hợp (3 kịch bản; 8, 16, 32 đội)",18,16,2,0,Ủng hộ một phần
+GT2,"Với D = F_VT - F_LTT: D_K1 > D_K3 và D_K2 > D_K1 ở 8, 16, 32 đội",6,6,0,0,Ủng hộ
+GT3,"Fc giảm sau mỗi lần tăng số đội 4 → 8 → 16 → 32 ở 3 thể thức, 3 kịch bản (27 phép); mức giảm Δ của LTT lớn hơn của VT và của BLT ở 3 kịch bản (6 phép)",33,27,1,5,Bị bác bỏ
+GT4,"F_L3 > F_L1 ở VT 4 đội, VT 8 đội, BLT 8 đội",3,3,0,0,Ủng hộ

@@ -1,13 +1,13 @@
 {
-  "name": "DA01 — Tra cứu công bằng thể thức thi đấu",
-  "short_name": "DA01 Tra cứu",
-  "description": "Ứng dụng tra cứu Bảng 7 theo quy tắc 4 bước từ dữ liệu đóng băng ngày 05/12/2026 của dự án KHKT DA01 Trường THPT Tứ Kiệt.",
+  "id": "./",
+  "name": "Tra cứu thể thức thi đấu, dự án DA01",
+  "short_name": "Thể thức thi đấu",
+  "description": "Chọn thể thức thi đấu theo số đội, số trận tối đa và thực lực các đội. Số liệu đóng băng ngày 05/12/2026, dự án DA01, Trường THPT Tứ Kiệt.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#F4F9FD",
-  "theme_color": "#143A7B",
+  "background_color": "#E8EFF8",
+  "theme_color": "#12346B",
   "lang": "vi",
   "icons": [
     {
@@ -18,8 +18,13 @@
     {
       "src": "icons/icon-512.png",
       "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "maskable"
     }
   ]
 }

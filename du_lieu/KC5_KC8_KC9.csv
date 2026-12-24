@@ -1,0 +1,20 @@
+﻿ma,noi_dung,ket_qua,chuan,dat
+KC5,"237 tệp, 5 550 000 mùa",0 mùa sai số trận,0 mùa sai,ĐẠT
+KC8,VT · K1 · 4 đội (L1): ô 37 (TN1) - ô 10 (TN0),"-0,1 ± 1,0 điểm %",KTC 95% của hiệu chứa 0,đạt
+KC8,VT · K1 · 8 đội (L1): ô 40 (TN1) - ô 11 (TN0),"0,4 ± 0,9 điểm %",KTC 95% của hiệu chứa 0,đạt
+KC8,BLT · K1 · 8 đội (L1): ô 43 (TN1) - ô 20 (TN0),"-0,1 ± 0,8 điểm %",KTC 95% của hiệu chứa 0,đạt
+KC8,LTT · K1 · 8 đội (S0): ô 46 (TN2) - ô 2 (TN0),"-0,6 ± 0,8 điểm %",KTC 95% của hiệu chứa 0,đạt
+KC9,ô 1 (TN0): LTT · K1 · 4 đội,"0,4196 [0,4128; 0,4264]","chính xác 0,4207 (Bảng VI.a)",trong KTC
+KC9,ô 4 (TN0): LTT · K2 · 4 đội,"0,5511 [0,5442; 0,5580]","chính xác 0,5532 (Bảng VI.a)",trong KTC
+KC9,ô 7 (TN0): LTT · K3 · 4 đội,"0,2866 [0,2803; 0,2929]","chính xác 0,2870 (Bảng VI.a)",trong KTC
+KC9,ô 10 (TN0): VT · K1 · 4 đội,"0,4181 [0,4112; 0,4249]","chính xác 0,4207 (Bảng VI.a)",trong KTC
+KC9,ô 13 (TN0): VT · K2 · 4 đội,"0,5555 [0,5486; 0,5623]","chính xác 0,5532 (Bảng VI.a)",trong KTC
+KC9,ô 16 (TN0): VT · K3 · 4 đội,"0,2832 [0,2770; 0,2894]","chính xác 0,2870 (Bảng VI.a)",trong KTC
+KC9,ô 19 (TN0): BLT · K1 · 4 đội,"0,4415 [0,4346; 0,4484]","chính xác 0,4484 (Bảng VI.a)",NGOÀI KTC
+KC9,ô 22 (TN0): BLT · K2 · 4 đội,"0,5983 [0,5915; 0,6050]","chính xác 0,5966 (Bảng VI.a)",trong KTC
+KC9,ô 25 (TN0): BLT · K3 · 4 đội,"0,2946 [0,2882; 0,3009]","chính xác 0,2940 (Bảng VI.a)",trong KTC
+KC9,ô 37 (TN1): VT · K1 · 4 đội · L1,"0,4166 [0,4098; 0,4234]","chính xác 0,4207 (Bảng VI.a)",trong KTC
+KC9,ô 38 (TN1): VT · K1 · 4 đội · L2,"0,4177 [0,4109; 0,4245]","chính xác 0,4207 (Bảng VI.a)",trong KTC
+KC9,ô 39 (TN1): VT · K1 · 4 đội · L3,"0,4667 [0,4597; 0,4736]","chính xác 0,4628 (Bảng VI.a)",trong KTC
+KC8,tổng kết,0/4 cặp không đạt,tối đa 1 cặp,ĐẠT
+KC9,tổng kết,1/12 ô ngoài KTC,tối đa 2/12,ĐẠT
